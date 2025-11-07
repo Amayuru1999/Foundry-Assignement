@@ -1,0 +1,26 @@
+#[profile.default]
+#src = "src"
+#out = "out"
+#libs = ["lib"]
+#
+## See more config options https://github.com/foundry-rs/foundry/blob/master/crates/config/README.md#all-options
+[profile.default]
+src = "src"
+out = "out"
+libs = ["lib"]
+solc_version = "0.8.24"
+optimizer = true
+optimizer_runs = 2000
+via_ir = false
+
+[profile.default.fuzz]
+runs = 256
+max_test_rejects = 65536
+
+[profile.ci]
+fuzz = { runs = 10000 }
+invariant = { runs = 256 }
+
+# Gas reporting
+gas_reports = ["DraftAthlete1155", "DraftCoin"]
+gas_reports_ignore = []

@@ -1,0 +1,151 @@
+# ============================================
+# Foundry / Solidity Project .gitignore
+# ============================================
+
+# ============ Foundry Build Artifacts ============
+cache/
+out/
+broadcast/
+artifacts/
+
+# Keep broadcast folder structure but ignore chain-specific data
+!/broadcast
+/broadcast/*/31337/
+/broadcast/**/dry-run/
+
+# ============ Environment Variables ============
+.env
+.env.local
+.env.*.local
+*.env
+
+# ============ Dependencies ============
+node_modules/
+lib/
+
+# Keep lib if you want to commit dependencies (optional)
+# Comment out the lib/ line above if you prefer to commit dependencies
+
+# ============ IDE & Editor Files ============
+# VSCode
+.vscode/
+*.code-workspace
+
+# JetBrains IDEs (IntelliJ, WebStorm, etc.)
+.idea/
+*.iml
+*.iws
+*.ipr
+
+# Sublime Text
+*.sublime-project
+*.sublime-workspace
+
+# Vim
+*.swp
+*.swo
+*~
+.*.swp
+
+# Emacs
+*~
+\#*\#
+.\#*
+
+# ============ Operating System Files ============
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+.Spotlight-V100
+.Trashes
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# Linux
+.directory
+
+# ============ Logs & Temporary Files ============
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+logs/
+*.tmp
+*.temp
+
+# ============ Coverage & Testing ============
+coverage/
+coverage.json
+lcov.info
+.coverage_cache/
+.hypothesis/
+
+# ============ Gas Reports & Snapshots ============
+# Keep gas reports if you want to track them in git
+# Uncomment the lines below if you want to ignore them
+# report/
+# .gas-snapshot
+# gas-snapshot.txt
+
+# ============ Documentation ============
+# Uncomment if you don't want to commit generated docs
+# docs/
+
+# ============ Deployment Artifacts ============
+# Keep deployment JSONs for reference, or uncomment to ignore
+# deployments/
+# deploy.json
+
+# ============ Security & Secrets ============
+# Private keys (extra safety - should be in .env but adding here too)
+*.key
+*.pem
+private_keys/
+secrets/
+
+# Wallet files
+keystore/
+wallets/
+
+# ============ Package Manager Files ============
+# npm
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
+
+# ============ Miscellaneous ============
+# Slither/Analysis outputs (optional - you might want to commit these)
+# slither-report.txt
+# slither-output.json
+
+# Verification artifacts
+# verification/
+
+# Backup files
+*.bak
+*.backup
+*~
+
+# ============ Project Specific ============
+# Add any project-specific ignores below this line
+
+# Ignore test artifacts if generating them
+test-results/
+test-output/
+
+# Ignore local scripts that shouldn't be shared
+scripts/local/
+*.local.sh
+
+# ============================================
+# Notes:
+# - Commit .env.example (template) but NEVER .env
+# - Keep important deployment artifacts
+# - Document any custom ignore rules here
+# ============================================
